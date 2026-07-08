@@ -1,84 +1,108 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OPAL Foundation</title>
-    <meta name="description" content="OPAL Foundation — Open Platform for Australian Learning.">
-    <meta name="theme-color" content="#FAFAF8">
-    <meta property="og:title" content="OPAL Foundation">
-    <meta property="og:description" content="Open Platform for Australian Learning">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.opal.foundation">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='o' x1='0%25' y1='50%25' x2='100%25' y2='50%25'%3E%3Cstop offset='0%25' stop-color='%235B9BD5'/%3E%3Cstop offset='35%25' stop-color='%237DC9A8'/%3E%3Cstop offset='70%25' stop-color='%23F5C57B'/%3E%3Cstop offset='100%25' stop-color='%23E89BAB'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='14' fill='url(%23o)'/%3E%3C/svg%3E">
-    <style>
-        :root {
-            --bg: #FAFAF8;
-            --ink: #1A1A1A;
-            --tagline: #555;
-            --line-opacity: 0.85;
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html, body { height: 100%; }
-        body {
-            background: var(--bg);
-            color: var(--ink);
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 2rem;
-        }
-        main {
-            max-width: 100%;
-        }
-        .title {
-            font-family: "Cambria", "Hoefler Text", "Georgia", serif;
-            font-weight: 400;
-            font-size: clamp(2rem, 5.5vw, 4rem);
-            letter-spacing: -0.005em;
-            line-height: 1.05;
-            white-space: nowrap;
-        }
-        .opal-line {
-            width: clamp(140px, 14vw, 200px);
-            height: 2px;
-            margin: 1.75rem auto 1.75rem;
-            background: linear-gradient(
-                90deg,
-                #5B9BD5 0%,
-                #7DC9A8 35%,
-                #F5C57B 70%,
-                #E89BAB 100%
-            );
-            border-radius: 1px;
-            opacity: var(--line-opacity);
-        }
-        .tagline {
-            font-size: clamp(1rem, 1.7vw, 1.2rem);
-            font-weight: 400;
-            color: var(--tagline);
-            letter-spacing: 0.03em;
-        }
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --bg: #121212;
-                --ink: #F2F1EC;
-                --tagline: #B5B4AE;
-                --line-opacity: 1;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OPAL Foundation</title>
+<meta name="description" content="OPAL Foundation — Open Platform for Australian Learning.">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:title" content="OPAL Foundation">
+<meta property="og:description" content="Open Platform for Australian Learning">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.opal.foundation">
+<meta property="og:image" content="https://www.opal.foundation/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<style>
+:root {
+  --bg: #0A0A0A;
+  --ink: #F2ECDF;
+  --tagline: #9A938A;
+  --link: #C7B98A;
+  --link-hover: #E8DAA8;
+  --line-opacity: 0.95;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Sitka Text", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+main {
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.logo {
+  display: block;
+  width: clamp(220px, 30vw, 420px);
+  height: auto;
+  margin-bottom: 1.25rem;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.title {
+  font-family: "Sitka Display", "Sitka Heading", "Sitka Text", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(2rem, 5.5vw, 4rem);
+  letter-spacing: -0.005em;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+.opal-line {
+  width: clamp(140px, 14vw, 200px);
+  height: 2px;
+  margin: 1.75rem auto 1.75rem;
+  background: linear-gradient(90deg, #5B9BD5 0%, #7DC9A8 35%, #F5C57B 70%, #E89BAB 100%);
+  border-radius: 1px;
+  opacity: var(--line-opacity);
+}
+.tagline {
+  font-family: "Sitka Heading", "Sitka Subheading", "Sitka Text", Georgia, serif;
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+  font-weight: 400;
+  color: var(--tagline);
+  letter-spacing: 0.03em;
+}
+.repo {
+  margin-top: 1.25rem;
+  font-family: "Sitka Small", "Sitka Text", Georgia, serif;
+  font-size: clamp(0.8rem, 1.2vw, 0.95rem);
+  letter-spacing: 0.02em;
+}
+.repo a {
+  color: var(--link);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(199, 185, 138, 0.35);
+  padding-bottom: 1px;
+  transition: color 150ms ease, border-color 150ms ease;
+}
+.repo a:hover, .repo a:focus {
+  color: var(--link-hover);
+  border-bottom-color: rgba(232, 218, 168, 0.9);
+}
+</style>
 </head>
 <body>
-    <main>
-        <h1 class="title">OPAL Foundation</h1>
-        <div class="opal-line" aria-hidden="true"></div>
-        <p class="tagline">Open Platform for Australian Learning</p>
-    </main>
+<main>
+<img class="logo" src="/logo.png" alt="OPAL Foundation logo — a diploma scroll with an opal seal" width="1024" height="1024">
+<h1 class="title">OPAL Foundation</h1>
+<div class="opal-line" aria-hidden="true"></div>
+<p class="tagline">Open Platform for Australian Learning</p>
+<p class="repo"><a href="https://github.com/OPAL-Foundation" rel="me noopener">github.com/OPAL-Foundation</a></p>
+</main>
 </body>
 </html>
